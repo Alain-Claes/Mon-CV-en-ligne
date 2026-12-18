@@ -28,6 +28,7 @@
   margin: 0;
   padding: 0;
   /*font-size: 16px;*/
+  text-decoration: none;
 }
 
 :root{
@@ -56,6 +57,267 @@ body{
 }
 
 h1, h2, h3, h4{
-    font-family: "Raleway-Bold";
     text-align: center;
+}
+
+
+/* En-tête */
+
+.container_header{
+    display: flex;
+    padding: 20px 30px;
+    background-color: var(--second-color);
+    color: var(--primary-color);
+}
+
+.photo{
+    width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.infos{
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+}
+
+.photo img{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+}
+
+.infos h1{
+    font-family: 'Lato-Bold', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.infos h2{
+    font-family: 'Lato-Regular', sans-serif;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+} 
+
+.adresse{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 10px 50px;
+}
+
+.contact_item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone{
+    width: 15px;
+    height: auto;
+}
+
+p{
+    font-size: 0.75rem;
+    font-family: "Raleway-Regular", sans-serif;
+}
+
+a{
+    color: var(--primary-color);
+    font-size: 0.75rem;
+}
+
+
+/* Corps du CV */
+
+.corps_cv{
+    display: flex;
+}
+
+/* Colonne de gauche */
+
+.sidebar{
+  width: 32%;
+  background-color: var(--back-gray);
+  padding: 40px 35px;
+}
+
+.section_sidebar{
+  margin-bottom: 35px;
+}
+
+.sidebar h3,
+.main-content h3,
+.content h3{
+  font-family: 'Lato', sans-serif;
+  color: var(--second-color);
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.sidebar h4,
+.content h4{
+    font-family: 'Lato', sans-serif;
+    color: var(--text);
+    font-size: 1rem;
+}
+
+hr{
+    opacity: 25%;
+    margin: 0 0 10px 0;
+}
+
+.list_principal,
+.list_langue{
+    list-style: none;
+}
+
+.list_langue li{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.list_principal li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.etoile{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    color: var(--second-color);
+    font-size: 1rem;
+}
+
+.langue{
+    text-align: right;
+}
+
+.carre{
+    margin-bottom: 35px;
+}
+.carre li{
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 4px;
+    font-size: 0.95rem;
+}
+
+.carre li::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7px;
+    width: 6px;
+    height: 6px;
+    background-color: var(--second-color);
+}
+
+li{
+    list-style: none;
+}
+
+/* Colonne de droite */
+
+main > section{
+    width: 60%;
+}
+
+.content{
+  width: 68%;
+  padding: 40px 35px;
+}
+
+.content p{
+    text-indent: 40px;
+    text-align: justify;
+}
+
+.profil,
+.formations,
+.stages,
+.exp_prof{
+    margin-bottom: 25px;
+}
+
+.formations h4,
+.stages h4,
+.exp_prof h4{
+    text-align: left;
+}
+
+.font_italic{
+      font-family: 'Raleway-Italic', sans-serif;
+      margin-top: 10px;
+}
+
+.dates{
+    font-family: 'Raleway-Regular', sans-serif;
+    text-align: right;
+    color: var(--second-color);
+}
+
+.liste_droite li{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+}
+
+
+/*  Pieds de page */
+
+.container_footer{
+    display: flex;
+    padding: 20px 30px;
+    background-color: var(--second-color);
+    color: var(--primary-color);
+    justify-content: center;
+    align-items: center;
+}
+
+.liste_footer li{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.item_footer a{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icone_footer{
+    width: 25px;
+    height: auto;
+}
+
+
+/* Effets graphiques*/
+
+.font_italic:hover{
+    font-family: 'Raleway-Italic', sans-serif;
+    margin-top: 10px;
+    background-color: var(--back-gray);
+    border-left: 3px solid var(--second-color);
+}
+
+.photo img:hover{
+    cursor: zoom-in;
+}
+
+.font_italic_footer:hover{
+    background-color: transparent;
+}
+
+.item_footer img:hover{
+    opacity: 50%;
 }
